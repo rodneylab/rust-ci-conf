@@ -14,7 +14,7 @@ workflows:
         - 'actions/checkout@v7.0.1'
         - 'bnjbvr/cargo-machete@v0.10.1'
         - 'codecov/codecov-action@v7.1.1'
-        - 'dprint/check@v2.7'
+        - 'dprint/check@v2.8'
         - 'dtolnay/rust-toolchain@stable'
         - 'step-security/harden-runner@v2.24.0'
     '.github/workflows/links.yml':
@@ -103,9 +103,9 @@ dependencies:
         commit: 'sha1-530a344fe896d73d3051f14d9985d10463c95fba'
         owner_id: 36412122
         repo_id: 181782286
-    'dprint/check@v2.7':
-        ref: 'v2.7'
-        commit: 'sha1-84bad67496489d795764b52b60d0667746b2961f'
+    'dprint/check@v2.8':
+        ref: 'v2.8'
+        commit: 'sha1-55ff67cb6b7a470bc648d6f898a8ab820d1bff05'
         owner_id: 64226271
         repo_id: 347730676
         uses:
